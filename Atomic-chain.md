@@ -119,8 +119,7 @@ print(h.h_matrix)
      [ 0.3+0.j -0.7+0.j]]
 
 
-
-![png](atom_chains_files/atom_chains_10_1.png)
+![](https://user-images.githubusercontent.com/4588093/74798947-5304b680-5323-11ea-85d8-7ad834cb4902.png)
 
 
 Let us specify periodic bondary conditions. Below, assume that system is translated in along axis z:
