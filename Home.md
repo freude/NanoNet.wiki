@@ -14,6 +14,8 @@ Nanonet can be installed using detailed instruction described [here](https://git
 - [Atomic chain](https://github.com/freude/NanoNet/wiki/Atomic-chain)
 
 ## Getting Started
+- [Python interface](https://github.com/freude/NanoNet/wiki/Python-interface)
+- [Command line interface](https://github.com/freude/NanoNet/wiki/Command-line-interface)
 
 
 ## Authors
