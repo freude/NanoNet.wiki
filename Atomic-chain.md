@@ -168,12 +168,7 @@ ax.plot(kk, np.sort(np.real(band_sructure)), 'k')
 plt.show()
 ```
 
-
-![png](atom_chains_files/atom_chains_16_0.png)
-
-
-
-
+![](https://user-images.githubusercontent.com/4588093/74798843-01f4c280-5323-11ea-86c4-a57a90447493.png)
 
 ```python
 
