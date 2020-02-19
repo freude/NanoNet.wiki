@@ -7,48 +7,17 @@ and periodic systems translated in one, two or three dimensions.
 
 All computations can be governed by means of the python application programming interface (pyAPI) or the command line interface (CLI).
 
-## Getting Started
+Nanonet can be installed using detailed instruction described [here](https://github.com/freude/NanoNet/wiki/Installation).
 
-### Prerequisites
-
-The source distribution can be obtained from GitHub:
-
-```bash
-git clone https://github.com/freude/NanoNet.git
-cd NanoNet
-```
-
-All dependencies can be installed at once by invoking the following command
- from within the source directory:
-
-```bash
-pip install -r requirements.txt
-```
-
-### Installing
-
-In order to install the package `tb` just invoke
-the following line in the bash from within the source directory:
-
-```
-pip install .
-```
-
-### Running the tests
-
-All tests may be run by invoking the command:
-
-```
-nosetests --with-doctest
-```
-
-### Examples of usage
+## Examples of usage
 
 - [Atomic chain](jupyter_notebooks/atom_chains.ipynb)
 - [Huckel model](jupyter_notebooks/Hukel_model.ipynb)
 - [Bulk silicon](jupyter_notebooks/bulk_silicon.ipynb)
 - [Bulk silicon - initialization via an input file](jupyter_notebooks/bulk_silicon_with_input_file.ipynb)
 - [Silicon nanowire](jupyter_notebooks/silicon_nanowire.ipynb)
+
+## Getting Started
 
 ### Python interface
 
