@@ -9,14 +9,13 @@ All computations can be governed by means of the python application programming 
 
 Nanonet can be installed using detailed instruction described [here](https://github.com/freude/NanoNet/wiki/Installation).
 
-## Examples of usage
-
-- [Atomic chain](https://github.com/freude/NanoNet/wiki/Atomic-chain)
-
 ## Getting Started
 - [Python interface](https://github.com/freude/NanoNet/wiki/Python-interface)
 - [Command line interface](https://github.com/freude/NanoNet/wiki/Command-line-interface)
 
+## Examples of usage
+
+- [Atomic chain](https://github.com/freude/NanoNet/wiki/Atomic-chain)
 
 ## Authors
 
