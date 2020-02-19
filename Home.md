@@ -11,11 +11,7 @@ Nanonet can be installed using detailed instruction described [here](https://git
 
 ## Examples of usage
 
-- [Atomic chain](jupyter_notebooks/atom_chains.ipynb)
-- [Huckel model](jupyter_notebooks/Hukel_model.ipynb)
-- [Bulk silicon](jupyter_notebooks/bulk_silicon.ipynb)
-- [Bulk silicon - initialization via an input file](jupyter_notebooks/bulk_silicon_with_input_file.ipynb)
-- [Silicon nanowire](jupyter_notebooks/silicon_nanowire.ipynb)
+- [Atomic chain](https://github.com/freude/NanoNet/wiki/Atomic-chain)
 
 ## Getting Started
 
