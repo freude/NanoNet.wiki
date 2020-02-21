@@ -1,6 +1,7 @@
 # Chain of coupled Hydrogen-like atoms
 ## Prerequisites
 
+Before starting, let us import all the required modules.
 
 ```python
 %matplotlib inline
