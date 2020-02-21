@@ -1,7 +1,6 @@
 # Chain of coupled Hydrogen-like atoms
 ## Prerequisites
 
-Before starting, let us import all the required modules.
 
 ```python
 %matplotlib inline
@@ -120,7 +119,8 @@ print(h.h_matrix)
      [ 0.3+0.j -0.7+0.j]]
 
 
-![](https://user-images.githubusercontent.com/4588093/74798947-5304b680-5323-11ea-85d8-7ad834cb4902.png)
+
+![png](atom_chains_files/atom_chains_10_1.png)
 
 
 Let us specify periodic bondary conditions. Below, assume that system is translated in along axis z:
@@ -168,7 +168,10 @@ ax.plot(kk, np.sort(np.real(band_sructure)), 'k')
 plt.show()
 ```
 
-![](https://user-images.githubusercontent.com/4588093/74798843-01f4c280-5323-11ea-86c4-a57a90447493.png)
+
+![png](atom_chains_files/atom_chains_16_0.png)
+
+
 
 ```python
 
