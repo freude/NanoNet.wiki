@@ -18,7 +18,7 @@ Nanonet can be installed using detailed instruction described [here](https://git
 - [Atomic chain](https://github.com/freude/NanoNet/wiki/Atomic-chain)
 - [Bulk silicon](https://github.com/freude/NanoNet/wiki/Bulk-silicon)
 - [Silicon nanowire](https://github.com/freude/NanoNet/wiki/Silicon-nanowire)
-- [Green's function](https://github.com/freude/NanoNet/wiki/Greens-function)
+- [Green's function](https://github.com/freude/NanoNet/wiki/Green's-function)
 
 ## Authors
 
